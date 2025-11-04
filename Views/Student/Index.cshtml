@@ -1,0 +1,30 @@
+﻿@model IEnumerable<DBconnectivityDEMO.Models.Student>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">🎓 Student List</h2>
+    <div class="text-end mb-3">
+        <a href="/Student/Create" class="btn btn-primary">Add New Student</a>
+    </div>
+
+    <table class="table table-bordered table-hover table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Mark</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.Name</td>
+                    <td>@item.Mark</td>
+                    <td>@item.Course</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

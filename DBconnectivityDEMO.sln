@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBconnectivityDEMO", "DBconnectivityDEMO.csproj", "{F99B047E-A54B-41ED-983A-A466DBE1AA55}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F99B047E-A54B-41ED-983A-A466DBE1AA55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F99B047E-A54B-41ED-983A-A466DBE1AA55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F99B047E-A54B-41ED-983A-A466DBE1AA55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F99B047E-A54B-41ED-983A-A466DBE1AA55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B60F4204-E2DE-4FFD-8988-0F045D7E1983}
+	EndGlobalSection
+EndGlobal
