@@ -4727,11 +4727,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mannya\\source\\repos\\DBconnectivityDEMO\\DBconnectivityDEMO.csproj",
+      "projectUniqueName": "C:\\Users\\Mannya\\Desktop\\DBconnectivityDEMO\\DBconnectivityDEMO.csproj",
       "projectName": "DBconnectivityDEMO",
-      "projectPath": "C:\\Users\\Mannya\\source\\repos\\DBconnectivityDEMO\\DBconnectivityDEMO.csproj",
+      "projectPath": "C:\\Users\\Mannya\\Desktop\\DBconnectivityDEMO\\DBconnectivityDEMO.csproj",
       "packagesPath": "C:\\Users\\Mannya\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mannya\\source\\repos\\DBconnectivityDEMO\\obj\\",
+      "outputPath": "C:\\Users\\Mannya\\Desktop\\DBconnectivityDEMO\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
